@@ -108,8 +108,8 @@ git push origin mission-01-yourname
 
 | Name | GitHub username |
 |------|----------------|
-| Partner 1: | |
-| Partner 2: | |
+| Partner 1: | Queen|
+| Partner 2: | Davina |
 
 ---
 
