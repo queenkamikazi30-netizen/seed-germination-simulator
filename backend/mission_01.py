@@ -35,8 +35,12 @@
 # foundation of your entire simulator is in place.
 # ───────────────────────────────────────────────────────
 def classify_ph(ph):
-    # YOUR CODE HERE ↓
-    pass
+    if ph < 6.0:
+       return "acidic"
+    elif ph <= 7.5:
+        return "neutral"
+    else:
+        return "alkaline"
 
 
 # ───────────────────────────────────────────────────────
@@ -63,9 +67,14 @@ def classify_ph(ph):
 # it actually gives useful scientific advice.
 # ───────────────────────────────────────────────────────
 def predict_growth(ph):
-    # YOUR CODE HERE ↓
-    pass
+    water_type = classify_ph(ph)
 
+    if water_type == "neutral":
+        return "The seed will germinate well! pH is in the fine."
+    elif water_type == "acidic":
+        return "The seed will likely fail.This water is too acidic for growth."
+    else:
+        return "The seed will fail.This water is too alkaline for growth."
 
 # ───────────────────────────────────────────────────────
 # TODO 3: Get input safely from the user
